@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avalon</title>
+<meta name="description" content="Aleshkigali">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='13' font-size='15' font-family='monospace'>~</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="under" aria-hidden="true"></canvas>
+<canvas id="draw" aria-hidden="true"></canvas>
+<canvas id="photo" aria-hidden="true" hidden></canvas>
+<nav id="flow" aria-label="所有日子"></nav>
+
+<nav id="blog" class="ui">
+  <h1>Avalon</h1>
+  <div id="list"></div>
+  <div id="post" aria-live="polite"></div>
+  <div id="foot"><a href="#all">全部</a><span>Aleshkigali</span></div>
+</nav>
+
+<div id="home" class="ui off"><a href="#">Avalon</a><a class="all" href="#all">全部</a></div>
+<section id="cap" class="ui off" aria-live="polite"><div class="meta"><span class="where"></span><span class="date"></span></div><h2></h2><p></p><button id="hold" class="btn" type="button" hidden>按住照片，看原来的样子</button></section>
+<nav id="axis" class="ui off" aria-label="所有时刻"><i></i></nav>
+<div id="tint" class="ui bar off" role="group" aria-label="颜色"></div>
+<div id="edit" class="ui bar" hidden></div>
+<noscript>这里要开 JavaScript 才看得见。</noscript>
+
+<script src="js/moments.js"></script>
+<script src="js/shared.js"></script>
+<script src="js/cover.js"></script>
+<script src="js/draw.js"></script>
+<script src="js/effects.js"></script>
+<script src="js/photo.js"></script>
+<script src="js/tint.js"></script>
+<script src="js/flow.js"></script>
+<script src="js/axis.js"></script>
+<script src="js/main.js"></script>
+<script src="js/add.js"></script>
+<script src="js/edit.js"></script>
+</body>
+</html>
